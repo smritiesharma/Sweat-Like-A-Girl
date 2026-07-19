@@ -147,15 +147,6 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 5. Open a Pull Request
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License — feel free to use, modify, and distribute it.
-
-> *No `LICENSE` file detected yet — add one via GitHub's "Add file" menu to make this official.*
-
----
-
 ## 👩‍💻 Author
 
 **Smriti Sharma**
