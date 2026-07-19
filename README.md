@@ -31,8 +31,6 @@ Many fitness apps feel generic, cluttered, or male-default in their design and t
 - 🔧 **Component-Based Architecture** — Built with reusable React components for easy scaling
 - ✅ **Linted Codebase** — ESLint configured to enforce consistent, clean code
 
-> 💡 *Planning to add tracking, login, or progress charts? List them here so recruiters can see the app's full vision.*
-
 ---
 
 ## 🛠️ Tech Stack & Tools
@@ -64,8 +62,6 @@ Sweat-Like-A-Girl/
 ├── package.json           # Project dependencies & scripts
 └── README.md
 ```
-
-> 📌 *Update this tree once your `src/` folder has more subfolders (e.g. `pages/`, `hooks/`, `context/`) so contributors can navigate quickly.*
 
 ---
 
